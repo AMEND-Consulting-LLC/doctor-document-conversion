@@ -6,7 +6,7 @@ requires-python = ">=3.10"
 dependencies = [
   "certifi",
   "chardet>=3.0.4",
-  "django>=3.2,<4",
+  "django>=5.2.20,<6",
   "django-environ>=0.8.1",
   "eyed3",
   "gunicorn==20.1",
