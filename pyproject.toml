@@ -30,7 +30,7 @@ dependencies = [
   "seal-rookery>=2.2.1",
   "sentry-sdk",
   "six>=1.15",
-  "urllib3>=1.25.10",
+  "urllib3>=2.8.0",
   "x-ray==0.3.3",
 ]
 
