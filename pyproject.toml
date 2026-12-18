@@ -26,7 +26,7 @@ dependencies = [
   "pytesseract>=0.3.5",
   "python-magic",
   "reportlab",
-  "requests>=2.25",
+  "requests>=2.33.0",
   "seal-rookery>=2.2.1",
   "sentry-sdk",
   "six>=1.15",
